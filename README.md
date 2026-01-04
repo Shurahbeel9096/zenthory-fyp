@@ -1,16 +1,33 @@
-# zenthory
+# Zenthory
 
-A new Flutter project.
+Zenthory is a Flutter-based personal finance tracking application developed as a Final Year Project (FYP).
 
-## Getting Started
+The application allows users to manage income, expenses, and budgets through a simple and user-friendly mobile interface.
 
-This project is a starting point for a Flutter application.
+---
 
-A few resources to get you started if this is your first Flutter project:
+## Features
+- Expense and income tracking
+- Budget management
+- Category-wise records
+- Flutter-based mobile UI
+- Backend integration
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+---
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Technologies Used
+- Flutter (Dart)
+- Node.js
+- Docker & Docker Compose
+- Android Platform
+
+---
+
+## Backend Setup (Docker)
+The backend service is containerized using Docker.
+
+To Run backend:
+```bash
+docker compose up --build
+## Backend runs on:
+http://localhost:3000
